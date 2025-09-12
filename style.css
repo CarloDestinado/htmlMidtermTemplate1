@@ -171,7 +171,7 @@ nav ul li a.btn {
 
 .btn {
   display: inline-block;
-  padding: 10px 20px;
+  padding: 1px 5px;
   background: red;
   color: #fff !important;
   text-decoration: none;
@@ -184,7 +184,7 @@ nav ul li a.btn {
 }
 
 .gallery {
-  padding: 60px 50px;
+  padding: 20px 40px;
 }
 
 .gallery h2 {
